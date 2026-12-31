@@ -1,0 +1,10 @@
+1.ftp(21): old vsftpd 2.3.4.Risk:High.
+2.telnet (23): unencrypted login.Risk:High.
+3.SSH (22): old openSSH 4.7p1.Risk: Medium.
+4.HTTP (80): old Apache 2.2.8.Risk:High.
+5.SMB (139,445): Guest access,signing disabled.Risk:high.
+6. MySQL (3306): Old version 5.0.51a.Risk:high.
+Recommendation:Update services,disable insecure
+protocols,restict access and enable encryption.
+Testing was limited to the authorized Metasploitable 2 lab.
+No exploitation was performed

@@ -1,0 +1,2 @@
+# Nmap 7.991 scan initiated Wed Dec 30 13:43:18 2026 as: /usr/lib/nmap/nmap -Pn -sV --script smb-os-discovery -p 445 -oN smb_os.txt 192.168.56.101
+# Nmap done at Wed Dec 30 13:43:20 2026 -- 1 IP address (0 hosts up) scanned in 2.22 seconds
